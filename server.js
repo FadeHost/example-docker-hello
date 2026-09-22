@@ -17,7 +17,7 @@ http
     response.end(
       `<!doctype html><meta charset="utf-8"><title>Hello from a Dockerfile</title>` +
         `<body style="font-family:system-ui;margin:4rem auto;max-width:40rem;line-height:1.6">` +
-        `<h1>Hello from a Dockerfile</h1>` +
+        `<h1>Hello from a Dockerfile</h1><p><strong>Second commit, deployed by a push.</strong></p>` +
         `<p>This page is served by an image built from this repository's own Dockerfile.</p>` +
         `<p>Port ${port}. Started ${started}.</p>`,
     );
