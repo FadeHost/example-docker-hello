@@ -1,5 +1,7 @@
 # example-docker-hello
 
+[![Deploy to FadeHost](https://fadehost.com/deploy-button.svg)](https://laplace.fadehost.com/register?intent=app&repo=https://github.com/FadeHost/example-docker-hello)
+
 A minimal web app that ships its own `Dockerfile`, used to demonstrate and
 test building an app image from a repository.
 
